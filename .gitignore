@@ -1,6 +1,10 @@
 __pycache__/
 *.py[cod]
-student_results.db
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
 .env
+.streamlit/secrets.toml
 .venv/
 venv/
